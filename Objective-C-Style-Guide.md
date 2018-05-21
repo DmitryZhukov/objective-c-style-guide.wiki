@@ -808,7 +808,8 @@ When coding with conditionals, the left hand margin of the code should be the "g
 **Preferred:**
 
 ```objectivec
-- (void)someMethod {
+- (void)someMethod 
+{
   if (![someOther boolValue]) {
 	return;
   }
@@ -820,7 +821,8 @@ When coding with conditionals, the left hand margin of the code should be the "g
 **Not Preferred:**
 
 ```objectivec
-- (void)someMethod {
+- (void)someMethod 
+{
   if ([someOther boolValue]) {
     //Do something important
   }
