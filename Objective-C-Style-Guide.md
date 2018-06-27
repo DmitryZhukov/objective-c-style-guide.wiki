@@ -284,21 +284,21 @@ Use `#pragma mark -` to categorize methods in functional groupings and protocol/
 - (NSString *)methodName
 {
     if (user.isHappy) {
-		//Do something
-	} else {
-		//Do something else
-	}
+	//Do something
+    } else {
+	//Do something else
+    }
 }
 ```
 
 **Not Preferred:**
 ```objectivec
 - (NSString *)methodName {
-	if (user.isHappy) {
-	    //Do something
-	}
-	else
-	    //Do something else
+    if (user.isHappy) {
+        //Do something
+    }
+    else
+        //Do something else
 }
 ```
 
