@@ -30,6 +30,7 @@
 * [Singletons](#singletons)
 * [Line Breaks](#line-breaks)
 * [Xcode Project](#xcode-project)
+* [Формат блоков обратного вызова функций] (#Формат-блоков-обратного-вызова-функций)
 
 
 ## Oбщее
@@ -894,7 +895,7 @@ The physical files should be kept in sync with the Xcode project files in order 
 When possible, always turn on "Treat Warnings as Errors" in the target's Build Settings and enable as many [additional warnings](http://boredzo.org/blog/archives/2009-11-07/warnings) as possible. If you need to ignore a specific warning, use [Clang's pragma feature](http://clang.llvm.org/docs/UsersManual.html#controlling-diagnostics-via-pragmas).
 
 [Back to Table of Contents ](#table-of-contents)
-## Формат блоков обратного вызова
+## Формат блоков обратного вызова функций
 
 Блок обратного вызова для результата функции должен соответствовать формату ниже.
 ```objectivec
