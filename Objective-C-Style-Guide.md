@@ -897,17 +897,24 @@ When possible, always turn on "Treat Warnings as Errors" in the target's Build S
 [Back to Table of Contents ](#table-of-contents)
 ## Формат блоков обратного вызова функций
 
-Блок обратного вызова для результата функции должен соответствовать формату ниже.
+Придерживаться стиля единичного блок обратного вызова для возврата результата или ошибки работы функции.
+
+For example:
+
+**Preferred:**
 ```objectivec
-completionHandler:(nonnull void (^)(BOOL success, NSError * _Nullable error))completionHandler
+... completionHandler:(nonnull void (^)(BOOL success, NSError * _Nullable error))completionHandler
+// or
+... completionHandler:(nonnull void (^)(ResultValueType * _Nullable resultValue, NSError * _Nullable error))completionHandler
 ```
-Не допустимо:
+**Not Preferred:**
 ```objectivec
-success:(void (^)(void))success failed:(void (^)(NSError *))failed
+... success:(void (^)(void))success failed:(void (^)(NSError *))failed
 ```
-Параметры могут варьироваться, но в основных случаях нужно приводить к данному формату.
+Параметры могут варьироваться, но в основных случаях нужно приводить к формату пары параметров, результат и ошибка.
 Блок должен быть помечен nonnull, что приведет к чистому коду внутри метода и компилятор гарантированно не даст передать в функцию nil блок.
 
+[Back to Table of Contents ](#table-of-contents)
 # Other Objective-C Style Guides
 
 If ours doesn't fit your tastes, have a look at some other style guides:
