@@ -1,6 +1,6 @@
 ## Процесс:
 1. Любая задача, даже маленький баг фикс делается ([**в отдельной ветке**](https://github.com/DmitryZhukov/objective-c-style-guide/wiki/Модель-ветвления-Git))
-1. После окончания задачи создается [**pull request**](https://console.aws.amazon.com/codecommit/home?region=us-east-1#/repository/moneypro/pull-requests). В заголовке **pull request**'а указывается номер задачи и краткое описание (Например, MPI-12: Add PLUS subscriptioform)
+1. После окончания задачи создается [**pull request**](https://console.aws.amazon.com/codecommit/home?region=us-east-1#/repository/moneypro/pull-requests). В заголовке **pull request**'а указывается номер задачи и краткое описание (Например, MPI-12: Add PLUS subscription form)
 1. Задача переводится в статус **Code Review**. В задаче указывается ссылка на **pull request**, дополнительные пояснения по сделанным изменениям и назначается ревьювер.
 1. Ревьювер смотрит задачу, задает дополнительные вопросы посредством личных сообщений. О результате ревью отписывается в задачу в комментариях. Если задача принята, то задача переводится в статус **Completed**, если есть замечания - требуются изменения, ревьювер переводит задачу в статус **Rejected**.
 1. После неуспешного ревью, овнер делает правки, после чего все начинается со второго пункта.
@@ -9,5 +9,5 @@
 Пример команды мержа ветки zhdv-12 в feature_sync, с использованием smart commits  
 ```
 $ git checkout feature_sync  
-$ git merge --no-ff origin/zhdv-12 -m 'MPI-12 #complete #comment Merge zhdv-12 into feature_sync'
+$ git merge --no-ff origin/zhdv-12 -m 'MPI-12 Add PLUS subscriptioт form #complete #comment Merge zhdv-12 into feature_sync'
 ```
