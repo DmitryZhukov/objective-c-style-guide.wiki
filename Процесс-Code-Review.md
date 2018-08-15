@@ -7,6 +7,5 @@
 1. После успешного ревью, ревьювер пробует смержить ветки pull request'а через консоль, если возникают конфликты, то сообщается об этом владельцу задачи, владелец уже мержит и разрешает конфликты.
 
 Пример команды мержа ветки zhdv-12 в feature_sync, с использованием smart commits
-
 `$ git checkout feature_sync
 $ git merge --no-ff origin/zhdv-12 -m 'MPI-12 #complete #comment Merge zhdv-12 into feature_sync'`
