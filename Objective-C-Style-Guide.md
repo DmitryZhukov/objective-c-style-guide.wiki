@@ -144,6 +144,7 @@ An example source file, demonstrating the correct commenting and spacing for the
       @"hidden" : @NO
     };
   }
+
   return self;
 }
 
@@ -304,6 +305,14 @@ Use `#pragma mark -` to categorize methods in functional groupings and protocol/
 ```
 
 * There should be exactly one blank line between methods to aid in visual clarity and organization. Whitespace within methods should separate functionality, but often there should probably be new methods.
+* Vertical Whitespaces. They helps visually separate out logical blocks of code. Add one blank line before and after any (first and last line in function/cycle/statement should't be the blank line):
+```
+Cycles (for, while, etc.);
+Statements (if, switch);
+Definition/initialization blocks;
+Logical block of function calls;
+```
+
 * Prefer using auto-synthesis. But if necessary, `@synthesize` and `@dynamic` should each be declared on new lines in the implementation.
 * Colon-aligning method invocation should often be avoided.  There are cases where a method signature may have >= 3 colons and colon-aligning makes the code more readable. Please do **NOT** however colon align methods containing blocks because Xcode's indenting makes it illegible.
 
